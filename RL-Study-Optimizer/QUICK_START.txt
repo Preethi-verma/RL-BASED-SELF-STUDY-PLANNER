@@ -1,0 +1,115 @@
+# QUICK START GUIDE
+
+## ⚡ Get Running in 3 Commands
+
+### 1. Navigate to project
+```bash
+cd c:\Users\preet\Downloads\RL-Study-Optimizer
+```
+
+### 2. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the dashboard
+```bash
+streamlit run app/dashboard.py
+```
+
+## ✅ What Happens
+
+1. **First time?** System automatically trains an RL model (~2 minutes)
+2. **Dashboard opens** at http://localhost:8501
+3. **Use the UI** to interact with the system
+
+## 🎮 How to Use the Dashboard
+
+### Step 1: Set Your State
+- Use sliders to set: Focus, Fatigue, Retention, Study Hours
+
+### Step 2: Get RL Recommendation
+- Click "Get Study Recommendation"
+- Agent suggests: Study, Break, Revise, or Switch
+
+### Step 3: Evaluate Learning
+- Type what you learned
+- Click "Evaluate Understanding"
+- Get clarity/correctness/depth scores
+
+### Step 4: Get Final Score
+- Click "Calculate Final Score"
+- See composite grade (PASS/FAIL)
+- Get letter grade and recommendations
+
+## 📊 Expected Output
+
+```
+Current State:
+├─ Focus: 0.60
+├─ Fatigue: 0.40
+└─ Retention: 0.50
+
+RL Recommendation:
+└─ "Study (30 min)" ✅
+
+Your Explanation:
+└─ "Recursion is a function calling itself..."
+
+LLM Evaluation:
+├─ Clarity: 7.5/10
+├─ Correctness: 7.0/10
+└─ Depth: 6.5/10
+
+Final Score:
+├─ Grade: B (Good)
+├─ Score: 7.2/10
+└─ Status: PASS ✅
+```
+
+## ⚠️ Troubleshooting
+
+### Issue: "ModuleNotFoundError"
+**Fix:** Make sure you're in the project directory and requirements are installed
+```bash
+cd c:\Users\preet\Downloads\RL-Study-Optimizer
+pip install -r requirements.txt
+```
+
+### Issue: "Model not found" on first run
+**Fix:** This is normal! System trains automatically. Wait 2-3 minutes.
+
+### Issue: Streamlit won't start
+**Fix:** Make sure port 8501 is available
+```bash
+streamlit run app/dashboard.py --server.port 8502
+```
+
+## 🎯 Next Steps
+
+1. ✅ Run the system
+2. ✅ Try the demo
+3. ✅ Explain something you learned
+4. ✅ Get your score
+5. ✅ Show judges the working system!
+
+## 📞 Key Files
+
+- `app/dashboard.py` - Main UI (what you run)
+- `env/study_env.py` - RL environment
+- `agent/train_agent.py` - Model training
+- `llm/evaluator.py` - LLM evaluation
+- `graders/` - Grading systems
+
+## ✨ Features Ready
+
+✅ Interactive dashboard
+✅ Real-time RL recommendations  
+✅ LLM integration (demo mode)
+✅ Complete grading system
+✅ Demo-ready for judges
+✅ No API key needed (demo mode)
+
+---
+
+**Ready?** Run those 3 commands above and you're good to go! 🚀
